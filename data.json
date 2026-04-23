@@ -1,0 +1,50 @@
+[
+    {
+        "name": "abdul wahab siddiqi",
+        "age": 19,
+        "email": "abc@gmail.com",
+        "pin": 2222,
+        "accountNo.": 1234,
+        "balance": 0
+    },
+    {
+        "name": "wahab",
+        "age": 22,
+        "email": "wahab@gmail.com",
+        "pin": 2222,
+        "accountNo.": "1234",
+        "balance": 0
+    },
+    {
+        "name": "abdul wahab",
+        "age": 19,
+        "email": "abdul@gmail.com",
+        "pin": 4357,
+        "accountNo.": "9X45$yt",
+        "balance": 1000
+    },
+    {
+        "name": "abdul wahab siddiqi",
+        "age": 19,
+        "email": "siddiqi@gmail.com",
+        "pin": 4321,
+        "accountNo.": "YB0FGw",
+        "balance": 0
+    },
+    {
+        "name": "hehe",
+        "age": 32,
+        "email": "hehe@gmail.com",
+        "pin": 1000,
+        "accountNo.": "E4XFl0",
+        "balance": 0
+    },
+    {
+        "name": "aw",
+        "age": 20,
+        "email": "aw@gmail.com",
+        "pin": 1001,
+        "accountNo.": "Wd6Htc",
+        "balance": 100
+    }
+]
